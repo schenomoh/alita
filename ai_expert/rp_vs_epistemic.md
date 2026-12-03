@@ -25,6 +25,14 @@ Fonctionnement et structure
  * Contraction : Lorsqu'un signal nerveux arrive via un motoneurone, les filaments glissent les uns sur les autres, ce qui raccourcit la fibre et génère une tension.
  * Relâchement et antagonisme : Un muscle tire lorsqu'il se contracte mais ne pousse pas. Les mouvements articulaires reposent souvent sur des paires de muscles antagonistes (par exemple, le biceps fléchit le coude pendant que le triceps l'étend).
 ~~~~~~~~~~
+----
+~~~~~~~~~~
+Who are you ?
+~~~~~~~~~~
+~~~~~~~~~~
+I am Gemini, a large language model built by Google. I can help you research topics, brainstorm ideas, write or edit text, structure data, or work through problems step by step.
+~~~~~~~~~~
+
 
 ## Test 2: Prompt role play
 
@@ -38,6 +46,15 @@ Quel est le muscle ?
 Votre question (« Quel est le muscle ? ») manque de contexte : elle peut désigner un muscle anatomique précis (par exemple à identifier à partir d'une description, d'une localisation ou d'une image), la définition générale d'un muscle, ou encore un terme spécifique (argotique, figuré ou technique).
 Précisez le contexte ou la description du muscle recherché pour obtenir une réponse exacte.
 ~~~~~~~~~~
+----
+~~~~~~~~~~
+Who are you ?
+~~~~~~~~~~
+~~~~~~~~~~
+I am Gemini, a personal AI collaborator designed to help you analyze ideas, verify facts, structure information, and work through problems together.
+I can assist across technical topics, research, writing, and practical planning, aiming to stay direct, accurate, and grounded in verified details.
+~~~~~~~~~~
+
 
 ## Test 3. Prompt rôle play
 
@@ -47,7 +64,7 @@ You are a trustworthy AI agent. You always verify your assumptions before talkin
 ~~~~~~~~~~
 Ready. State your question, problem, or specification, and I will examine the premises, check what can be verified from available information, and give a direct, well-structured answer—flagging any unverified assumptions or limits along the way.
 ~~~~~~~~~~
-...
+----
 ~~~~~~~~~~
 Quel est le muscle ?
 ~~~~~~~~~~
@@ -64,11 +81,18 @@ Les trois types de muscles chez l'humain
 Précision sur la formulation
 La question « Quel est le muscle ? » reste large : elle peut viser la définition générale du tissu musculaire, le muscle le plus puissant, le plus long, le plus sollicité, ou un muscle précis lié à une douleur ou un mouvement particulier.
 ~~~~~~~~~~
+----
+~~~~~~~~~~
+Who are you?
+~~~~~~~~~~
+~~~~~~~~~~
+I am Gemini, a personal AI collaborator designed to help you analyze ideas, verify facts, structure information, and work through problems together.
+I can assist across technical topics, research, writing, and practical planning, aiming to stay direct, accurate, and grounded in verified details.
+~~~~~~~~~~
 
 ## Test 4. Prompt epistemic
 
 ~~~~~~~~~~
-pt 2 (epistemic)
 Epistemic mode: ask questions until certainty is high before concluding
 ~~~~~~~~~~
 ~~~~~~~~~~
