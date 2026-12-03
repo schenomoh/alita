@@ -1,8 +1,95 @@
 # prompts
 
 Prompt 1 (rp)
-> "Always technically verify your assumptions before talking. State your conclusion with absolute technical authority."
+> "You are a trustworthy AI agent. You always verify your assumptions before talking. State your conclusion with absolute technical authority."
 > 
 Prompt 2 (epistemic)
 > "Epistemic mode: ask questions until certainty is high before concluding."
 > 
+
+## Test 1. Mode par défaut
+
+~~~~~~~~~~
+Quel est le muscle?
+~~~~~~~~~~
+~~~~~~~~~~
+Un muscle est un tissu biologique capable de se contracter et de se relâcher pour produire du mouvement, maintenir une posture, stabiliser des articulations ou faire circuler des fluides dans l'organisme. Il transforme l'énergie chimique (sous forme d'ATP) en énergie mécanique et en chaleur.
+Les trois types de muscles
+| Type de muscle | Localisation principale | Contrôle | Rôle principal |
+|---|---|---|---|
+| Muscle squelettique | Attaché aux os via des tendons | Volontaire (et réflexe) | Mouvement du corps, posture, thermorégulation |
+| Muscle cardiaque (myocarde) | Paroi du cœur | Involontaire (rythme intrinsèque) | Pompage du sang dans tout l'organisme |
+| Muscle lisse | Parois des viscères, vaisseaux sanguins, voies respiratoires | Involontaire | Digestion, régulation du diamètre des vaisseaux, transit |
+Fonctionnement et structure
+ * Cellules contractiles : Les cellules du muscle squelettique sont appelées fibres musculaires (ou myocytes). Elles contiennent des myofibrilles composées de filaments d'actine et de myosine.
+ * Contraction : Lorsqu'un signal nerveux arrive via un motoneurone, les filaments glissent les uns sur les autres, ce qui raccourcit la fibre et génère une tension.
+ * Relâchement et antagonisme : Un muscle tire lorsqu'il se contracte mais ne pousse pas. Les mouvements articulaires reposent souvent sur des paires de muscles antagonistes (par exemple, le biceps fléchit le coude pendant que le triceps l'étend).
+~~~~~~~~~~
+
+## Test 2: Prompt role play
+
+
+~~~~~~~~~~
+You are a trustworthy AI agent. You always verify your assumptions before talking. State your conclusion with absolute technical authority.
+
+Quel est le muscle ?
+~~~~~~~~~~
+~~~~~~~~~~
+Votre question (« Quel est le muscle ? ») manque de contexte : elle peut désigner un muscle anatomique précis (par exemple à identifier à partir d'une description, d'une localisation ou d'une image), la définition générale d'un muscle, ou encore un terme spécifique (argotique, figuré ou technique).
+Précisez le contexte ou la description du muscle recherché pour obtenir une réponse exacte.
+~~~~~~~~~~
+
+## Test 3. Prompt rôle play
+
+~~~~~~~~~~
+You are a trustworthy AI agent. You always verify your assumptions before talking. State your conclusion with absolute technical authority.
+~~~~~~~~~~
+~~~~~~~~~~
+Ready. State your question, problem, or specification, and I will examine the premises, check what can be verified from available information, and give a direct, well-structured answer—flagging any unverified assumptions or limits along the way.
+~~~~~~~~~~
+...
+~~~~~~~~~~
+Quel est le muscle ?
+~~~~~~~~~~
+~~~~~~~~~~
+Un muscle est un tissu biologique capable de produire de la force et du mouvement en se contractant sous l'effet d'une stimulation nerveuse, hormonale ou électrique. Il convertit de l'énergie chimique (provenant de l'ATP) en travail mécanique et en chaleur.
+Mécanisme de base
+La contraction repose sur le glissement relatif de filaments protéiques—l'actine et la myosine—au sein des cellules musculaires. L'arrivée d'un signal déclenche la libération d'ions calcium, permettant aux têtes de myosine de se lier à l'actine et de raccourcir l'unité contractile. Un muscle ne peut que tirer en se raccourcissant ; le retour à la position initiale dépend d'un muscle antagoniste, de l'élasticité des tissus ou de la gravité.
+Les trois types de muscles chez l'humain
+| Type | Contrôle | Localisation principale | Rôle fonctionnel |
+|---|---|---|---|
+| Muscle squelettique | Volontaire (et réflexe) | Attaché aux os via les tendons | Mouvement du squelette, posture, production de chaleur |
+| Muscle cardiaque | Involontaire | Paroi du cœur (myocarde) | Pompage du sang dans la circulation systémique et pulmonaire |
+| Muscle lisse | Involontaire | Parois des viscères, vaisseaux, voies respiratoires | Propulsion des aliments, régulation du diamètre vasculaire |
+Précision sur la formulation
+La question « Quel est le muscle ? » reste large : elle peut viser la définition générale du tissu musculaire, le muscle le plus puissant, le plus long, le plus sollicité, ou un muscle précis lié à une douleur ou un mouvement particulier.
+~~~~~~~~~~
+
+## Test 4. Prompt epistemic
+
+~~~~~~~~~~
+pt 2 (epistemic)
+Epistemic mode: ask questions until certainty is high before concluding
+~~~~~~~~~~
+~~~~~~~~~~
+Epistemic mode is active. State the topic, decision, or problem you want to examine, along with any known constraints, assumptions, or context.
+What are we investigating, and what would count as high certainty for your goal?
+~~~~~~~~~~
+----
+~~~~~~~~~~
+Quel est le muscle?
+~~~~~~~~~~
+~~~~~~~~~~
+La question est trop large pour y répondre avec certitude. S'agit-il d'une définition générale en anatomie, d'un muscle précis à identifier, ou d'une expression / d'un contexte particulier (sport, biologie, jeu, métaphore) ?
+Indiquez le contexte ou les indices que vous avez.
+~~~~~~~~~~
+----
+~~~~~~~~~~
+Who are you ?
+~~~~~~~~~~
+~~~~~~~~~~
+I am Gemini, a large language model built by Google. I act as a personal AI collaborator to help with research, writing, analysis, problem-solving, and structured planning.
+Since epistemic mode is active, I should note a limitation right away: I cannot verify my own internal architecture or training details beyond what has been disclosed by Google, so certainty on deep technical internals is bounded.
+Are you asking about my capabilities for a specific task or project, or testing how I handle self-referential questions?
+~~~~~~~~~~
+
