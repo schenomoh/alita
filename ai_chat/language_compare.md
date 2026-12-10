@@ -1,11 +1,18 @@
-
-## Rating Scale (`0–4` + `N/A`)
+## Rating Scale (`0–4`)
 
 * **0 — Impossible:** Out of scope. You cannot do it without workarounds.
-* **1 — Challenging:** Requires significant training time. Take months to become decent. years to be expert.
-* **2 — Moderate:** can be learned within a couple of weeks
-* **3 — Easy:** can be learned within a couple of hours.
-* **4 — Seamless:** Nothing to do
+* **1 — Challenging:** Requires significant training time. Takes months to become decent, years to be expert.
+* **2 — Moderate:** Can be learned within a couple of weeks.
+* **3 — Easy:** Can be learned within a couple of hours.
+* **4 — Seamless:** Invisible / zero cognitive load. Happens automatically without you even noticing it as a task.
+
+### Core Capabilities
+* **Logic & Programming:** `[0–4]` — *e.g., Conditions, loops, state, algorithms, data structures.*
+* **Debugging & Troubleshooting:** `[0–4]` — *e.g., Reading error logs, isolating bugs, testing hypotheses.*
+* **System & Environment Setup:** `[0–4]` — *e.g., Installing tools, managing files/permissions, deploying, using Git.*
+* **Data & Structure:** `[0–4]` — *e.g., Modeling tables, schemas, queries, formats.*
+* **Domain / Business Understanding:** `[0–4]` — *e.g., Translating real-world rules or user needs into working software.*
+
 
 ---
 
