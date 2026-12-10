@@ -1,3 +1,4 @@
+# template
 ## Rating Scale (`0–4`)
 
 * **0 — Impossible:** Out of scope. You cannot do it without workarounds.
@@ -63,3 +64,70 @@
 * **Scalability & Runtime Reliability:** `[0–4]` — *Performance under load, concurrency, large data volumes, and uptime demands.*
 * **Security, Governance & Auditability:** `[0–4]` — *Role-based access, secrets handling, compliance, and audit trails.*
 * **Day-2 Maintainability & Exit Cost:** `[0–4]` — *Upgrade safety, hiring pool, long-term support, and freedom from lock-in.*
+
+
+# example excel
+## Rating Scale (`A–E`)
+
+* **A — Seamless:** Invisible / zero cognitive load. Happens automatically without you even noticing it as a task.
+* **B — Easy:** Can be learned within a couple of hours.
+* **C — Moderate:** Can be learned within a couple of weeks.
+* **D — Challenging:** Requires significant training time. Takes months to become decent, years to be expert.
+* **E — Impossible:** Out of scope. You cannot do it without workarounds.
+
+---
+
+## Evaluation Profile: Microsoft Excel
+
+### Rubric 1: Entry & Accessibility (The Floor)
+* **Setup & First Working Output:** `A` — Open a workbook and type values or basic sums immediately; zero environment configuration.
+* **Cost & Hardware Barrier:** `B` — Runs on any standard PC/Mac; requires a paid license, though widely pre-installed in workplaces.
+* **Conceptual & Syntax Forgiveness:** `B` — Visual grid, autocomplete formula hints, and point-and-click cell references forgive most structural confusion early on.
+* **Learning Resources & Community:** `A` — Ubiquitous tutorials, forums, built-in templates, and decades of examples for virtually any task.
+
+---
+
+### Rubric 2: User Experience & Ergonomics (Day-to-Day Feel)
+* **Feedback & Debugging Clarity:** `C` — Immediate cell recalculation and Formula Evaluator help, but nested formulas and cryptic `#VALUE!` / `#REF!` errors become hard to trace.
+* **Editing & Navigation Efficiency:** `B` — Fast keyboard shortcuts, drag-fill, and instant visual inspection for tabular data; becomes cramped when editing long formulas or VBA.
+* **Safe Experimentation:** `C` — Multi-level Undo works for manual edits, but silent auto-formatting (e.g., dates/leading zeros) and accidental overwrites easily corrupt data without version diffs.
+
+---
+
+### Rubric 3: Non-Technical Autonomy (Low/No-Code & Domain Users)
+* **Creating From Scratch:** `A` — Anyone can build a functional tracker, budget, or calculation sheet in minutes without programming knowledge.
+* **Configuring & Customizing:** `B` — Formatting, conditional rules, charts, and PivotTables can be customized via menus within a few hours.
+* **Operational Self-Sufficiency:** `B` — Users can run, update, and share workbooks independently without IT or developer support.
+
+---
+
+### Rubric 4: Technical Power & Engineering (The Ceiling)
+* **Expressiveness & Granular Control:** `C` — Dynamic arrays, `LAMBDA`, Power Query, and VBA cover complex logic, though low-level memory/system control or modern software architecture is absent or clunky.
+* **Extensibility & Integration:** `C` — Connects to CSVs, SQL databases, and web feeds via Power Query, but lacks native package management or clean REST/CLI integration without workarounds.
+* **Engineering Workflow (VC, Testing, CI/CD):** `E` — Binary `.xlsx` files break text-based Git diffs, lack native unit-test frameworks, and cannot participate in standard CI/CD pipelines without external workarounds.
+
+---
+
+### Rubric 5: Production & Organizational Readiness (Enterprise Axis)
+* **Scalability & Runtime Reliability:** `D` — Performance degrades sharply with volatile formulas, large row counts (hundreds of thousands of rows), or heavy multi-user concurrent edits.
+* **Security, Governance & Auditability:** `D` — Workbook passwords are weak, cell-level audit trails are minimal, and logic/data are entangled in the same file.
+* **Day-2 Maintainability & Exit Cost:** `D` — Inherited workbooks with undocumented cross-sheet formulas and legacy macros take months to untangle safely.
+
+---
+
+## Annex: Assumptions & Prerequisites
+
+### Assumptions
+* **Evaluation Boundary:** Native Microsoft Excel (Desktop M365) out of the box (formulas, PivotTables, Power Query, VBA), excluding third-party add-ins or external runtimes.
+* **Workbook Scale:** Standard small-to-medium workbooks (under ~100,000 rows).
+
+### Technical Prerequisites
+* **Licensing & OS:** Active Microsoft 365 or standalone Excel license on Windows or macOS.
+* **Hardware & Input:** Standard PC/Mac with local tabular data (`.xlsx`, `.csv`).
+
+### User Profile Prerequisites (Core Capabilities)
+* **Logic & Programming:** `C` — *Nested `IF`/`XLOOKUP`, dynamic arrays, or basic VBA/Power Query.*
+* **Debugging & Troubleshooting:** `C` — *Tracing formula precedents/dependents and resolving `#N/A` or `#REF!` errors.*
+* **System & Environment Setup:** `A` — *No setup required beyond opening the application.*
+* **Data & Structure:** `C` — *Structuring flat tables, relational lookups, and PivotTables.*
+* **Domain / Business Understanding:** `B` — *Translating operational or financial rules into grid formulas.*
