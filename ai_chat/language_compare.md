@@ -1,46 +1,58 @@
-I want to compare software developement facilities in term of user experience, accessibility and possibilities for technical and non technical people. Give evaluation template with bullet points which can be rated from impossible (0) to seemless (4). 
 
-I must be able to compare very different user experiences: scratch, python, assembly, informatica, phpbb, eclipse, sql, wordpress, etc....
+## Rating Scale (`0–4` + `N/A`)
 
-
------
-
-## Rating Scale (`0–4`)
-
-* **0 — Impossible:** Cannot be done natively or practically.
-* **1 — Hard:** Steep learning curve, heavy boilerplate, frequent errors, or major friction.
-* **2 — Moderate:** Achievable with tutorials, plugins, or workarounds.
-* **3 — Smooth:** Straightforward for its intended audience with minor friction.
-* **4 — Seamless:** Intuitive, fast, and natural with minimal setup or barriers.
+* **0 — Impossible:** Out of scope. You cannot do it without workarounds.
+* **1 — Challenging:** Requires significant training time. Take months to become decent. years to be expert.
+* **2 — Moderate:** can be learned within a couple of weeks
+* **3 — Easy:** can be learned within a couple of hours.
+* **4 — Seamless:** Nothing to do
 
 ---
 
-## Evaluation Template
+## Evaluation Profile: `[Facility / Tool Name]`
 
-### Facility / Tool Name: `[Name]`
-* **Category / Type:** `[e.g., Visual block language, General-purpose language, Low-level assembly, ETL platform, Forum CMS, IDE, Query language, Web CMS]`
+### Context & Unit of Analysis
+* **Tool / Facility Name:** `[Name]`
+* **Abstraction Layer:** `[Instruction Set / Query Language / General Language / IDE / ETL Platform / Turnkey CMS]`
+* **Evaluation Boundary:** `[Core artifact alone | Typical ecosystem/stack — specify what is included]`
 
-#### 1. User Experience (UX)
-* **Setup & First Run:** `[0–4]` — *How fast can someone install or open it and get a working result?*
-* **Feedback & Debugging:** `[0–4]` — *How clear are error messages, live previews, logs, and step-by-step inspection?*
-* **Day-to-Day Ergonomics:** `[0–4]` — *How pleasant and efficient is editing, navigating, testing, and maintaining work?*
+---
 
-#### 2. Accessibility (Entry & Inclusion)
-* **Cost & Hardware Barrier:** `[0–4]` — *Can people run it on standard hardware or free/low-cost tiers without specialized gear or licenses?*
-* **Syntax & Conceptual Load:** `[0–4]` — *How forgiving is it of typos, jargon, memory management, or complex architecture?*
-* **Documentation & Community Help:** `[0–4]` — *How easy is it to find clear examples, guides, and answers when stuck?*
+### Rubric A: Entry & Accessibility (The Floor)
+*Evaluates how easily someone can start, understand, and operate the tool without specialized background.*
+* **Setup & First Working Output:** `[0–4]` — *Time and effort from zero to a functional result.*
+* **Cost & Hardware Barrier:** `[0–4]` — *Ability to run on standard hardware and free/accessible licensing.*
+* **Conceptual & Syntax Forgiveness:** `[0–4]` — *Protection against syntax errors, jargon, and low-level traps.*
+* **Learning Resources & Community:** `[0–4]` — *Availability of clear tutorials, examples, and troubleshooting help.*
 
-#### 3. Non-Technical Possibilities (Low/No-Code, Beginners, Domain Users)
-* **Building From Scratch:** `[0–4]` — *Can a non-programmer build something useful on their own?*
-* **Configuring & Customizing:** `[0–4]` — *Can a non-technical user adjust layouts, rules, workflows, or content safely?*
-* **Avoiding Catastrophic Failure:** `[0–4]` — *How well does the environment prevent breaking the system or losing data?*
+---
 
-#### 4. Technical Possibilities (Engineers, Architects, Power Users)
-* **Expressiveness & Control:** `[0–4]` — *Can an engineer model complex logic, edge cases, performance, or low-level behavior?*
-* **Extensibility & Integration:** `[0–4]` — *How well does it connect to APIs, databases, libraries, custom code, or external tools?*
-* **Engineering Workflow (VC, Testing, Automation):** `[0–4]` — *How well does it support version control, automated testing, CI/CD, and team collaboration?*
+### Rubric B: User Experience & Ergonomics (Day-to-Day Feel)
+*Evaluates friction during active creation, inspection, and iteration.*
+* **Feedback & Debugging Clarity:** `[0–4]` — *Quality of error messages, live previews, logs, and state inspection.*
+* **Editing & Navigation Efficiency:** `[0–4]` — *Speed and comfort of writing, structuring, and refactoring work.*
+* **Safe Experimentation:** `[0–4]` — *Ease of undoing mistakes, sandboxing changes, and avoiding destructive errors.*
 
-#### Summary Notes
-* **Total Score:** `[0–48]` *(or average per section out of `4.0`)*
-* **Best Fit:** `[Who gets the highest value from this tool?]`
-* **Biggest Bottleneck:** `[Main limitation or trade-off]`
+---
+
+### Rubric C: Non-Technical Autonomy (Low/No-Code & Domain Users)
+*Evaluates what a non-programmer can accomplish independently.*
+* **Creating From Scratch:** `[0–4]` — *Ability to build a complete, useful artifact without writing code.*
+* **Configuring & Customizing:** `[0–4]` — *Ability to modify behavior, layout, or rules via UI/settings.*
+* **Operational Self-Sufficiency:** `[0–4]` — *Ability to run, update, and maintain the result without developer intervention.*
+
+---
+
+### Rubric D: Technical Power & Engineering (The Ceiling)
+*Evaluates depth, control, and software-engineering rigor for technical builders.*
+* **Expressiveness & Granular Control:** `[0–4]` — *Ability to implement complex logic, edge cases, and performance tuning.*
+* **Extensibility & Integration:** `[0–4]` — *Ability to connect with APIs, external data, libraries, and custom code.*
+* **Engineering Workflow (VC, Testing, CI/CD):** `[0–4]` — *Support for text-based diffs, version control, automated tests, and team collaboration.*
+
+---
+
+### Rubric E: Production & Organizational Readiness (Enterprise Axis)
+*Evaluates viability for critical business operations, teams, and long-term maintenance.*
+* **Scalability & Runtime Reliability:** `[0–4]` — *Performance under load, concurrency, large data volumes, and uptime demands.*
+* **Security, Governance & Auditability:** `[0–4]` — *Role-based access, secrets handling, compliance, and audit trails.*
+* **Day-2 Maintainability & Exit Cost:** `[0–4]` — *Upgrade safety, hiring pool, long-term support, and freedom from lock-in.*
